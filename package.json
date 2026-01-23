@@ -1,5 +1,5 @@
 {
-  "name": "rules-eval-claude-only",
+  "name": "notification-service",
   "version": "1.0.0",
-  "description": "Test repository for repo rules evaluation - CLAUDE.md only"
+  "description": "Notification delivery service"
 }
